@@ -11,6 +11,18 @@ const TEMPLATES = {
   "Linux": ["*~",".directory",".Trash-*",".nfs*"],
   "VS Code": [".vscode/*","!.vscode/extensions.json","*.code-workspace"],
   "IntelliJ IDEA": [".idea/","*.iml","out/"],
+  "C# / .NET": ["bin/","obj/","*.user","*.suo",".vs/","packages/"],
+  "PHP": ["vendor/",".env","composer.lock","*.log"],
+  "Go": ["*.exe","*.dll","*.so","*.dylib","*.test","*.out","vendor/"],
+  "Rust": ["target/","Cargo.lock","**/*.rs.bk"],
+  "Flutter / Dart": [".dart_tool/",".packages","build/",".flutter-plugins",".flutter-plugins-dependencies"],
+  "Vue": ["node_modules/","dist/",".env.local","coverage/"],
+  "Angular": ["node_modules/","dist/",".angular/","coverage/"],
+  "Ruby": ["*.gem",".bundle/","vendor/bundle/","log/","tmp/"],
+  "Swift": [".build/","DerivedData/","*.xcuserstate","xcuserdata/"],
+  "Kotlin": ["*.class","build/",".gradle/","*.log"],
+  "C / C++": ["*.o","*.obj","*.exe","*.dll","*.so","build/"],
+  "Docker": [".env","docker-compose.override.yml"],
   "Android": ["*.apk","*.aab",".gradle/","local.properties","build/"]
 };
 const LICENSES = {

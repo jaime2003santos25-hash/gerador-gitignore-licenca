@@ -1,20 +1,27 @@
-/* Estilos: layout responsivo, legível no celular e no computador. */
-:root{color-scheme:light dark;--bg:#0d1117;--card:#161b22;--text:#e6edf3;--muted:#9da7b3;--accent:#2f81f7;--border:#30363d}
+/* Estilos: visual escuro estilo GitHub, responsivo e leve. */
+:root{color-scheme:dark;--bg:#0d1117;--card:#161b22;--text:#e6edf3;--muted:#9da7b3;--accent:#2f81f7;--accent2:#3fb950;--border:#30363d}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
-header,main,footer{max-width:960px;margin:auto;padding:24px 16px}
-header{text-align:center;padding-top:48px}
-h1{font-size:clamp(1.8rem,5vw,3rem);margin:0 0 8px}
-header p{color:var(--muted)}
-section{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;margin:20px 0}
-.options{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-.options label{border:1px solid var(--border);border-radius:999px;padding:8px 14px;cursor:pointer;display:flex;gap:8px;align-items:center;min-height:44px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(1000px 400px at 50% -100px,#1c2a4a,var(--bg));color:var(--text);line-height:1.55}
+header,main,footer{max-width:900px;margin:auto;padding:20px 16px}
+header{text-align:center;padding-top:52px}
+.badge{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:4px 14px;color:var(--accent2);font-size:.85rem;margin:0}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:14px 0 8px;letter-spacing:-.02em}
+.subtitle{color:var(--muted);font-size:1.08rem;max-width:640px;margin:auto}
+section{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px;margin:22px 0;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+h2{margin:0 0 6px;font-size:1.4rem}
+.explain{color:var(--muted);margin:0 0 14px}
+code{background:#21262d;padding:1px 6px;border-radius:6px;font-size:.92em}
+.options{display:flex;flex-wrap:wrap;gap:9px;margin:14px 0}
+.options label{border:1px solid var(--border);border-radius:999px;padding:8px 14px;cursor:pointer;display:flex;gap:8px;align-items:center;min-height:44px;margin:0;transition:border-color .15s,background .15s}
+.options label:has(input:checked){border-color:var(--accent);background:rgba(47,129,247,.14)}
 .options input{accent-color:var(--accent);width:18px;height:18px}
-label{display:block;margin:14px 0}
-select,input[type=text],input[type=number]{display:block;width:100%;margin-top:6px;padding:12px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:1rem}
+label{display:block;margin:14px 0;font-weight:600}
+select,input,textarea{display:block;width:100%;margin-top:6px;padding:12px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:1rem;font-weight:400;font-family:inherit}
+select:focus,input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
-button{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:1rem;cursor:pointer;min-height:44px}
-button:hover{filter:brightness(1.1)}
-pre{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:16px;overflow:auto;max-height:420px;white-space:pre-wrap;font-size:.9rem}
-footer{color:var(--muted);text-align:center}
+button{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:1rem;font-weight:600;cursor:pointer;min-height:46px}
+button.secondary{background:#21262d;border:1px solid var(--border);color:var(--text)}
+button:hover{filter:brightness(1.12)}
+pre{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:16px;overflow:auto;max-height:440px;white-space:pre-wrap;font-size:.88rem;line-height:1.5}
+footer{color:var(--muted);text-align:center;padding-bottom:44px}
 a{color:var(--accent)}

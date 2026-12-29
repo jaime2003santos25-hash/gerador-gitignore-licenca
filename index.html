@@ -1,37 +1,66 @@
-<!-- Página principal: estrutura da ferramenta, opções e áreas de resultado. -->
+<!-- Página principal: kit completo com README, .gitignore e LICENSE. -->
 <!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gerador de .gitignore e Licença</title>
-<meta name="description" content="Gere .gitignore e LICENSE para seu projeto em segundos, em português.">
+<title>Kit do Projeto — README, .gitignore e Licença</title>
+<meta name="description" content="Gere README.md, .gitignore e LICENSE para seu projeto em segundos, grátis e em português.">
+<meta property="og:title" content="Kit do Projeto — README, .gitignore e Licença">
+<meta property="og:description" content="Os 3 arquivos que todo projeto no GitHub deveria ter, gerados em segundos e em português.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-<h1>Gerador de <code>.gitignore</code> e Licença</h1>
-<p>Escolha as opções, copie ou baixe. Simples, gratuito e em português.</p>
+<p class="badge">Gratuito · Em português · Sem cadastro</p>
+<h1>Kit do Projeto 🚀</h1>
+<p class="subtitle">Os 3 arquivos que todo projeto no GitHub deveria ter — <strong>README</strong>, <strong>.gitignore</strong> e <strong>LICENSE</strong> — gerados em segundos, direto do celular.</p>
 </header>
 <main>
+<section aria-labelledby="readme-title">
+<h2 id="readme-title">1. 📄 README.md</h2>
+<p class="explain">É a <strong>capa do seu projeto</strong>: a primeira coisa que recrutador e outros devs leem no GitHub. Um README bonito mostra que você sabe apresentar seu trabalho.</p>
+<label>Nome do projeto
+<input id="readme-name" type="text" placeholder="Ex.: Sistema de Livraria"></label>
+<label>Descrição curta
+<input id="readme-desc" type="text" placeholder="Ex.: Sistema para cadastrar livros e controlar empréstimos"></label>
+<label>Tecnologias (separadas por vírgula)
+<input id="readme-tech" type="text" placeholder="Ex.: Java, Spring Boot, MySQL, React"></label>
+<label>Como rodar (um passo por linha)
+<textarea id="readme-run" rows="3" placeholder="git clone https://github.com/voce/projeto&#10;cd projeto&#10;./mvnw spring-boot:run"></textarea></label>
+<label>Seu nome
+<input id="readme-author" type="text" placeholder="Ex.: Jayme Santos" autocomplete="name"></label>
+<div class="actions">
+<button id="copy-readme" type="button">Copiar README.md</button>
+<button id="download-readme" type="button" class="secondary">Baixar README.md</button>
+</div>
+<pre id="readme-output" tabindex="0"></pre>
+</section>
+
 <section aria-labelledby="gitignore-title">
-<h2 id="gitignore-title">1. Seu .gitignore</h2>
+<h2 id="gitignore-title">2. 🙈 .gitignore</h2>
+<p class="explain">É a lista do que o Git deve <strong>ignorar e não enviar</strong> para o GitHub: senhas no <code>.env</code>, pasta <code>node_modules</code>, arquivos temporários. Sem ele, você pode vazar senha sem perceber.</p>
+<label>Buscar tecnologia
+<input id="search" type="search" placeholder="Ex.: java, react, windows..."></label>
 <div id="options" class="options"></div>
+<p id="no-results" class="explain" hidden>Nenhuma opção com esse nome. Tente outra busca.</p>
 <div class="actions">
 <button id="copy-gitignore" type="button">Copiar .gitignore</button>
-<button id="download-gitignore" type="button">Baixar .gitignore</button>
+<button id="download-gitignore" type="button" class="secondary">Baixar .gitignore</button>
 </div>
 <pre id="gitignore-output" tabindex="0"></pre>
 </section>
+
 <section aria-labelledby="license-title">
-<h2 id="license-title">2. Sua licença</h2>
+<h2 id="license-title">3. ⚖️ LICENSE</h2>
+<p class="explain">Diz <strong>o que os outros podem fazer</strong> com seu código: usar, copiar, vender. Sem licença, por padrão ninguém tem permissão de usar, mesmo o projeto sendo público.</p>
 <label>Licença
 <select id="license-select">
-<option value="mit">MIT</option>
-<option value="apache">Apache-2.0</option>
-<option value="gpl">GPL-3.0</option>
-<option value="bsd">BSD-3-Clause</option>
-<option value="unlicense">Unlicense</option>
+<option value="mit">MIT — a mais usada, permite quase tudo</option>
+<option value="apache">Apache-2.0 — como a MIT, com proteção de patente</option>
+<option value="gpl">GPL-3.0 — quem usar precisa abrir o código também</option>
+<option value="bsd">BSD-3-Clause — simples e permissiva</option>
+<option value="unlicense">Unlicense — domínio público, sem restrições</option>
 </select></label>
 <label>Seu nome ou organização
 <input id="license-name" type="text" placeholder="Ex.: Jayme Santos" autocomplete="name"></label>
@@ -39,13 +68,14 @@
 <input id="license-year" type="number" min="2000" max="2100"></label>
 <div class="actions">
 <button id="copy-license" type="button">Copiar LICENSE</button>
-<button id="download-license" type="button">Baixar LICENSE</button>
+<button id="download-license" type="button" class="secondary">Baixar LICENSE</button>
 </div>
 <pre id="license-output" tabindex="0"></pre>
 </section>
 </main>
 <footer>
 <p>Feito por <a href="https://github.com/jaime2003santos25-hash">Jayme Santos</a>. Templates inspirados em <a href="https://github.com/github/gitignore">github/gitignore</a> (CC0) e textos de licença de <a href="https://choosealicense.com">choosealicense.com</a>.</p>
+<p>Se te ajudou, deixa uma ⭐ no <a href="https://github.com/jaime2003santos25-hash/gerador-gitignore-licenca">repositório</a>.</p>
 </footer>
 <script src="data.js"></script>
 <script src="app.js"></script>
