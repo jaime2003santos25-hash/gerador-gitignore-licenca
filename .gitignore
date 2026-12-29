@@ -1,0 +1,4 @@
+# Arquivos que não devem ir para o Git neste projeto.
+.DS_Store
+Thumbs.db
+*.log

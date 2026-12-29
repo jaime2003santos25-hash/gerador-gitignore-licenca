@@ -1,0 +1,53 @@
+<!-- Página principal: estrutura da ferramenta, opções e áreas de resultado. -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gerador de .gitignore e Licença</title>
+<meta name="description" content="Gere .gitignore e LICENSE para seu projeto em segundos, em português.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Gerador de <code>.gitignore</code> e Licença</h1>
+<p>Escolha as opções, copie ou baixe. Simples, gratuito e em português.</p>
+</header>
+<main>
+<section aria-labelledby="gitignore-title">
+<h2 id="gitignore-title">1. Seu .gitignore</h2>
+<div id="options" class="options"></div>
+<div class="actions">
+<button id="copy-gitignore" type="button">Copiar .gitignore</button>
+<button id="download-gitignore" type="button">Baixar .gitignore</button>
+</div>
+<pre id="gitignore-output" tabindex="0"></pre>
+</section>
+<section aria-labelledby="license-title">
+<h2 id="license-title">2. Sua licença</h2>
+<label>Licença
+<select id="license-select">
+<option value="mit">MIT</option>
+<option value="apache">Apache-2.0</option>
+<option value="gpl">GPL-3.0</option>
+<option value="bsd">BSD-3-Clause</option>
+<option value="unlicense">Unlicense</option>
+</select></label>
+<label>Seu nome ou organização
+<input id="license-name" type="text" placeholder="Ex.: Jayme Santos" autocomplete="name"></label>
+<label>Ano
+<input id="license-year" type="number" min="2000" max="2100"></label>
+<div class="actions">
+<button id="copy-license" type="button">Copiar LICENSE</button>
+<button id="download-license" type="button">Baixar LICENSE</button>
+</div>
+<pre id="license-output" tabindex="0"></pre>
+</section>
+</main>
+<footer>
+<p>Feito por <a href="https://github.com/jaime2003santos25-hash">Jayme Santos</a>. Templates inspirados em <a href="https://github.com/github/gitignore">github/gitignore</a> (CC0) e textos de licença de <a href="https://choosealicense.com">choosealicense.com</a>.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
